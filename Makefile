@@ -16,7 +16,7 @@ help:
 	@echo "  make qa            - Run all quality checks (format + lint-fix + typecheck)"
 	@echo "  make clean         - Remove cache directories and temporary files"
 	@echo "  make install       - Install development dependencies"
-	@echo "  make run           - Run the number guessing game (use ATTEMPTS=5 for limit)"
+	@echo "  make run           - Run the number guessing game (use ATTEMPTS=5 for limit of 5 attempts)"
 
 # Format code with Black
 format:

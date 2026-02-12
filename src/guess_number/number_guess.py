@@ -2,11 +2,13 @@
 
 import random
 
+
 def play(max_attempts: int | None = None) -> None:
     """Run a terminal number guessing game (0-100 inclusive).
 
     Args:
         max_attempts: Optional limit on guesses. If None, attempts are unlimited.
+
     """
     secret: int = random.randint(0, 100)
     attempts: int = 0
@@ -30,7 +32,9 @@ def play(max_attempts: int | None = None) -> None:
         attempts += 1
 
         if guess == secret:
-            print(f'Correct! The number was {secret}. You guessed it in {attempts} attempt(s).')
+            print(
+                f'Correct! The number was {secret}. You guessed it in {attempts} attempt(s).'
+            )
             return
         if guess < secret:
             hint = f'The number is higher than {guess}.'

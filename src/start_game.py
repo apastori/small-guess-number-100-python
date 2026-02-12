@@ -1,4 +1,4 @@
-"""Entry point to run the number guessing game. Use: python -m src.start_game [attempts]"""
+"""Entry point to run the number guessing game. Use: python -m src.start_game [attempts]."""
 
 import argparse
 
@@ -15,4 +15,5 @@ if __name__ == '__main__':
     if args.attempts is not None and args.attempts < 1:
         parser.error('attempts must be at least 1')
     from src.guess_number import play
+
     play(max_attempts=args.attempts)

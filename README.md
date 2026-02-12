@@ -9,7 +9,7 @@ This is a basic Python project boilerplate that includes a set of tools to ensur
 - **Unix-like (Git Bash, WSL, Linux, macOS):**  
   `make run`, or with venv activated: `python -m src.start_game`.
 
-**Optional: limit attempts.** To cap the number of guesses, pass the limit as an argument: `run_game.bat 5`, `.\run_game.ps1 5`, `run_game_ps1.bat 5`, or `make run ATTEMPTS=5`. With venv: `python -m src.start_game 5`.
+**Optional: limit attempts.** To cap the number of guesses (to 5 for example), pass the limit as an argument: `run_game.bat 5`, `.\run_game.ps1 5`, `run_game_ps1.bat 5`, or `make run ATTEMPTS=5`. With venv: `python -m src.start_game 5`.
 
 ## Tooling
 
