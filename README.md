@@ -1,6 +1,13 @@
-# Basic Python Boilerplate
+# Small Guessing Game in Python
 
-This is a basic Python project boilerplate that includes a set of tools to ensure code quality and consistency. It comes pre-configured with Black for code formatting, Ruff for linting, and MyPy for static type checking.
+This is a basic Python project boilerplate that includes a set of tools to ensure code quality and consistency. It comes pre-configured with Black for code formatting, Ruff for linting, and MyPy for static type checking. It also includes a terminal number guessing game (0-100).
+
+## Run the number guessing game
+
+- **Windows (PowerShell or CMD):**  
+  From the project folder, run `.\run_game.bat` (CMD) or `.\run_game.ps1` (PowerShell). You can also double-click `run_game.bat` in Explorer. If PowerShell blocks script execution, use `.\run_game_ps1.bat` instead of `.\run_game.ps1`. Or, with the venv activated: `python -m src.start_game`.
+- **Unix-like (Git Bash, WSL, Linux, macOS):**  
+  `make run`, or with venv activated: `python -m src.start_game`.
 
 ## Tooling
 
@@ -43,5 +50,7 @@ You can use either `make` or `invoke` to run the following commands:
 | **Type Check** | `make typecheck` | `invoke typecheck` | Runs MyPy to check for type errors. |
 | **Quality Assurance** | `make qa` | `invoke qa` | Runs all the quality checks: format, lint-fix, and typecheck. |
 | **Install Dependencies**| `make install` | `invoke install` | Installs the required Python packages from `requirements.txt`. |
+| **Run Game** | `make run` | — | Runs the number guessing game. On Windows, use `run_game.bat` or `run_game.ps1` if you don't have `make`. |
 | **Clean Project** | `make clean` | `invoke clean` | Removes cache directories and temporary files. |
 | **Help** | `make help` | `invoke help` | Shows the list of available commands. |
+
