@@ -9,6 +9,8 @@ This is a basic Python project boilerplate that includes a set of tools to ensur
 - **Unix-like (Git Bash, WSL, Linux, macOS):**  
   `make run`, or with venv activated: `python -m src.start_game`.
 
+**Optional: limit attempts.** To cap the number of guesses, pass the limit as an argument: `run_game.bat 5`, `.\run_game.ps1 5`, `run_game_ps1.bat 5`, or `make run ATTEMPTS=5`. With venv: `python -m src.start_game 5`.
+
 ## Tooling
 
 This boilerplate uses the following tools to maintain code quality:
@@ -50,7 +52,7 @@ You can use either `make` or `invoke` to run the following commands:
 | **Type Check** | `make typecheck` | `invoke typecheck` | Runs MyPy to check for type errors. |
 | **Quality Assurance** | `make qa` | `invoke qa` | Runs all the quality checks: format, lint-fix, and typecheck. |
 | **Install Dependencies**| `make install` | `invoke install` | Installs the required Python packages from `requirements.txt`. |
-| **Run Game** | `make run` | — | Runs the number guessing game. On Windows, use `run_game.bat` or `run_game.ps1` if you don't have `make`. |
+| **Run Game** | `make run` or `make run ATTEMPTS=5` | — | Runs the number guessing game. On Windows, use `run_game.bat 5` or `run_game.ps1 5` if you don't have `make`. |
 | **Clean Project** | `make clean` | `invoke clean` | Removes cache directories and temporary files. |
 | **Help** | `make help` | `invoke help` | Shows the list of available commands. |
 

@@ -16,7 +16,7 @@ help:
 	@echo "  make qa            - Run all quality checks (format + lint-fix + typecheck)"
 	@echo "  make clean         - Remove cache directories and temporary files"
 	@echo "  make install       - Install development dependencies"
-	@echo "  make run           - Run the number guessing game"
+	@echo "  make run           - Run the number guessing game (use ATTEMPTS=5 for limit)"
 
 # Format code with Black
 format:
@@ -69,6 +69,6 @@ install:
 	pip install -r requirements.txt
 	@echo "✅ Installation complete!"
 
-# Run the number guessing game
+# Run the number guessing game (usage: make run or make run ATTEMPTS=5)
 run:
-	python -m src.start_game
+	python -m src.start_game $(ATTEMPTS)
