@@ -3,7 +3,7 @@
 #  Tools: Black (formatter), Ruff (linter), MyPy (type checker)
 # ======================================================
 
-.PHONY: help format format-check lint lint-fix typecheck qa clean install
+.PHONY: help format format-check lint lint-fix typecheck qa clean install run
 
 # Default target - show help
 help:
@@ -16,6 +16,7 @@ help:
 	@echo "  make qa            - Run all quality checks (format + lint-fix + typecheck)"
 	@echo "  make clean         - Remove cache directories and temporary files"
 	@echo "  make install       - Install development dependencies"
+	@echo "  make run           - Run the number guessing game"
 
 # Format code with Black
 format:
@@ -67,3 +68,7 @@ install:
 	@echo "📦 Installing development dependencies..."
 	pip install -r requirements.txt
 	@echo "✅ Installation complete!"
+
+# Run the number guessing game
+run:
+	python -m src.start_game
